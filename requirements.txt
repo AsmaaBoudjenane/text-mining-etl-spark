@@ -1,0 +1,14 @@
+pyspark
+findspark
+rarfile
+scikit-learn
+textblob
+wordcloud
+plotly
+matplotlib
+pandas
+numpy
+nltk
+beautifulsoup4
+chardet
+openpyxl

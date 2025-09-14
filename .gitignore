@@ -1,0 +1,12 @@
+cat > .gitignore <<'EOF'
+*.pyc
+__pycache__/
+.env
+*.log
+models/trained/*
+!models/trained/.gitkeep
+data/raw/*
+!data/raw/.gitkeep
+results/*
+!results/.gitkeep
+EOF
